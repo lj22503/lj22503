@@ -22,7 +22,7 @@ AI / LLM     │ Prompt Engineering · AI Agent · RAG · Claude · 大模型应
 
 每天拆一个 AI 产品，只写三样东西：**可核实的事实**（每篇附 10+ 条官方来源）、**一手实测**、**明确标注的推断**。不给假精度，不把推断说成事实。
 
-进度 **15 / 100** → [teardown-100](https://github.com/lj22503/teardown-100) ｜ 最新一篇：[Relay.app](https://github.com/lj22503/teardown-100/tree/main/016-relay-app)
+进度 **29 / 100** → [teardown-100](https://github.com/lj22503/teardown-100) ｜ 最新一篇：[Writesonic](https://github.com/lj22503/teardown-100/tree/main/030-writesonic-2)
 
 
 ## 🚀 我在做的事
